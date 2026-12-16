@@ -15,7 +15,7 @@ The game is an Android game. The current version is 0.3.1. It runs on Android 7.
 
 The APK is signed. New builds install over older ones and keep your saves.
 
-The newest APK is always on the [releases page](https://github.com/Tripartitus/gate-of-belonging-releases/releases).
+The newest APK is always on the [releases page](https://github.com/cabelotus/gate-of-belonging-releases/releases).
 
 Developed by Cabelotus.
 
