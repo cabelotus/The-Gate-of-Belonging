@@ -4,7 +4,7 @@ The Gate of Belonging is a quiet 2.5D narrative adventure. You walk through a sm
 
 The story moves through a year of small work: a garden, a market, a stream that runs low and a gate that asks who belongs. Your choices change what the valley builds and how the story ends.
 
-The game is an Android game. The current version is 0.3.1. It runs on Android 7.0 or newer, in landscape.
+The game is an Android game. The current version is 0.3.2. It runs on Android 7.0 or newer, in landscape.
 
 ## Install the game
 
